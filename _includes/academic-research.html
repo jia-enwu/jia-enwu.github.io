@@ -6,7 +6,7 @@
       {% if include.home %}<a href="{{ '/publications/' | relative_url }}">All papers <span aria-hidden="true">→</span></a>{% endif %}
     </div>
     <div>
-{% for paper in papers %}{% if paper.category == 'manuscripts' and paper.job_market_paper != true %}
+{% for paper in papers %}{% if paper.category == 'manuscripts' %}
   {% include academic-paper.html paper=paper %}
 {% endif %}{% endfor %}
     </div>

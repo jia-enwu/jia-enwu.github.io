@@ -5,10 +5,9 @@ authors:
   - "Jiaen Wu"
 date: 2025-12-01
 venue: "Journal of Public Administration Research and Theory (2026, early view)"
-job_market_paper: true
-paper_label: "Paper (PDF)"
+paper_label: "Read my paper"
 category: manuscripts
-paperurl: "/files/job_market_paper_jiaen_wu.pdf"
+paperurl: "https://academic.oup.com/jpart/advance-article-abstract/doi/10.1093/jopart/muag032/8931594"
 excerpt: "A stacked difference-in-differences study of predictive algorithms in U.S. child protection, showing that adoption erodes analytical capacity—lower substantiation rates and slower investigations—without expanding operational capacity."
 ---
 
@@ -16,7 +15,7 @@ excerpt: "A stacked difference-in-differences study of predictive algorithms in 
 
 Public agencies increasingly hand frontline screening decisions to predictive algorithms, on the premise that doing so sharpens judgment and frees scarce capacity. Whether it holds in practice is another matter. Using NCANDS data from 2010 to 2023 and a stacked difference-in-differences design, I examine how the adoption of predictive screening reshaped decision-making in U.S. Child Protective Services. Algorithm adoption does not increase the number of investigations, and it produces a substantial decline in substantiation rates—evidence, I argue, of eroding rather than expanding capacity. To make sense of this, I develop the concept of routinized deference: under caseload pressure, caseworkers default to the algorithm's recommendation, and their work shifts from analyzing cases toward verifying the tool and managing its exceptions.
 
-*This is my job market paper. The paper is published in JPART (2026, early view).*
+*The paper is published in JPART (2026, early view).*
 
 ---
 

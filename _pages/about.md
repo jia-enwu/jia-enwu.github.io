@@ -17,7 +17,6 @@ redirect_from:
     <p class="profile-links"><a href="mailto:{{ site.author.email }}">Email</a><a href="{{ site.author.googlescholar }}">Google Scholar</a></p>
   </div>
   <div class="intro-copy">
-    <p class="eyebrow">On the 2026–27 academic job market</p>
     <p>I am a Ph.D. candidate at the O’Neill School of Public and Environmental Affairs, Indiana University Bloomington. My research focuses on <strong>public management and AI governance</strong>. I use causal inference, machine learning, and large-scale administrative data to study how public organizations make decisions and manage their workforce.</p>
     <p class="research-focus">I study how organizational arrangements shape professional judgment, workforce behavior, and the allocation of public resources. Specifically, I examine how governments’ use of AI reshapes bureaucratic discretion and accountability for public decisions.</p>
     <p>I am the principal investigator of a <strong>$200,000 project</strong> funded by <a href="https://www.schmidtsciences.org/ai-at-work/">Schmidt Sciences’ AI at Work program</a>, examining how AI training and work design affect public officials’ analytical capacity.</p>
@@ -31,29 +30,9 @@ redirect_from:
       </ul>
     </section>
     <div class="intro-actions">
-      <a class="button button-primary" href="{{ '/files/job_market_paper_jiaen_wu.pdf' | relative_url }}">Job Market Paper (PDF) <span aria-hidden="true">↗</span></a>
+      <a class="button button-primary" href="https://academic.oup.com/jpart/advance-article-abstract/doi/10.1093/jopart/muag032/8931594">Read my paper <span aria-hidden="true">↗</span></a>
       <a class="button" href="{{ '/files/Wu_CV.pdf' | relative_url }}">CV (PDF) <span aria-hidden="true">↗</span></a>
     </div>
-  </div>
-</section>
-
-{% assign jmp = site.publications | where: 'job_market_paper', true | first %}
-<section class="section section-jmp" id="job-market-paper" aria-labelledby="jmp-heading">
-  <div class="section-inner">
-    <div class="section-heading">
-      <h2 id="jmp-heading">Job Market Paper</h2>
-    </div>
-    <article class="paper-card">
-      <h3 class="jmp-title"><a href="{{ jmp.paperurl | relative_url }}">{{ jmp.title }}</a></h3>
-      <p class="authors">{{ jmp.authors | join: ', ' }}</p>
-      <p class="publication-status">{{ jmp.venue }}</p>
-      <p>I develop the concept of <em>routinized deference</em> to explain how organizational pressures can make following algorithmic advice more defensible than exercising independent judgment. Using a stacked difference-in-differences design in U.S. Child Protective Services, I find that predictive screening adoption was associated with a 15% decline in substantiation rates, longer investigations, and increasing alignment between frontline decisions and model-derived risk scores.</p>
-      <p><strong>Key takeaway:</strong> AI’s contribution to bureaucratic capacity depends on how agencies incorporate it into everyday work and support professional judgment.</p>
-      <div class="paper-actions">
-        <a class="button button-primary" href="{{ jmp.paperurl | relative_url }}">Read paper (PDF) <span aria-hidden="true">↗</span></a>
-        <a href="{{ jmp.url | relative_url }}">Research details <span aria-hidden="true">→</span></a>
-      </div>
-    </article>
   </div>
 </section>
 

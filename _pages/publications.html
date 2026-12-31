@@ -5,9 +5,4 @@ permalink: /publications/
 redirect_from:
   - /research/
 ---
-{% assign jmp = site.publications | where: 'job_market_paper', true | first %}
-<section class="research-group section-jmp" aria-labelledby="jmp-heading">
-  <h2 id="jmp-heading">Job Market Paper</h2>
-  {% include academic-paper.html paper=jmp %}
-</section>
 {% include academic-research.html %}

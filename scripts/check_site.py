@@ -78,13 +78,14 @@ for path in pages:
 
 home_text = homepage.read_text()
 home = Page(home_text)
-for anchor in ("job-market-paper", "research", "teaching", "grants"):
+for anchor in ("research", "teaching", "grants"):
     assert anchor in home.ids, f"Missing homepage section: {anchor}"
-assert home_text.index('id="job-market-paper"') < home_text.index('id="research"')
-for pdf in ("/files/Wu_CV.pdf", "/files/job_market_paper_jiaen_wu.pdf"):
+assert "job market" not in home_text.lower()
+assert "https://academic.oup.com/jpart/advance-article-abstract/doi/10.1093/jopart/muag032/8931594" in home.references
+for pdf in ("/files/Wu_CV.pdf",):
     assert pdf in home.references, f"Missing direct homepage PDF link: {pdf}"
     assert resolve_path(pdf).read_bytes().startswith(b"%PDF"), f"Invalid PDF: {pdf}"
-expected_papers = len(list((source / "_publications").glob("*.md"))) - 1
+expected_papers = len(list((source / "_publications").glob("*.md")))
 expected_courses = len(list((source / "_teaching").glob("*.md")))
 assert home_text.count('class="research-paper"') == expected_papers, "Missing or duplicated paper"
 assert home_text.count('class="course"') == expected_courses, "Missing or duplicated course"
@@ -93,4 +94,4 @@ assert "Journal of Public Administration Research and Theory (2026, early view)"
 for alias in ("/about/", "/about.html", "/research/", "/resume"):
     resolve_path(alias)
 print(f"PASS: {len(pages)} pages, {checked} local references, all original paper/course routes,")
-print(f"homepage sections, {expected_papers} other papers, {expected_courses} courses, redirects, and both direct PDFs.")
+print(f"homepage sections, {expected_papers} papers, {expected_courses} courses, redirects, and CV and journal links.")
