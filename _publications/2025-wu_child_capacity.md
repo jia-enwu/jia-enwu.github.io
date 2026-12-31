@@ -3,7 +3,7 @@ title: "Routinized Deference: Predictive Screening and Bureaucratic Capacity in 
 collection: publications
 authors:
   - "Jiaen Wu"
-date: 2025-12-01
+date: 2026-10-16
 venue: "Journal of Public Administration Research and Theory (2026, early view)"
 paper_label: "Read my paper"
 category: manuscripts
